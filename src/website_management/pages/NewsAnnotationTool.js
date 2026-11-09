@@ -109,8 +109,9 @@ const getSubcategoryDefinition = (label) => {
 
 const TRAINING_SET_PATH = "/article_dataset_versions/TurkerTrainingSet.json";
 const PASSING_PERCENTAGE = 0.75;
-const SUCCESS_CODE = "CQDAPDRG";
-const FAIL_CODE = "C16766NH";
+const SUCCESS_CODE = "C1079X9H";
+const FAIL_CODE = "C1ML7NGD";
+const ATTENTION_CHECK_FAIL_CODE = "C1272IUN";
 
 const ATTENTION_CHECKS = [
   {
@@ -668,7 +669,7 @@ function ToolMain({ newsFrequency, backgroundResponses, prolificId }) {
       percentage: percentageAtFailure,
       passed: false,
       failedAttentionCheck: true,
-      completionCode: FAIL_CODE,
+      completionCode: ATTENTION_CHECK_FAIL_CODE,
       saving: true,
       saveError: "",
     };
@@ -686,7 +687,7 @@ function ToolMain({ newsFrequency, backgroundResponses, prolificId }) {
         percentage: percentageAtFailure,
         passed: false,
         failedAttentionCheck: true,
-        completionCode: FAIL_CODE,
+        completionCode: ATTENTION_CHECK_FAIL_CODE,
         failedAttentionCheckDetails: incorrectChecks.map((check) => ({
           questionId: check.id,
           question: check.question,
