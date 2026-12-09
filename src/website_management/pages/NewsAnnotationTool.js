@@ -109,9 +109,9 @@ const getSubcategoryDefinition = (label) => {
 
 const TRAINING_SET_PATH = "/article_dataset_versions/TurkerTrainingSet.json";
 const PASSING_PERCENTAGE = 0.75;
-const SUCCESS_CODE = "CQ1VMX6D";
-const FAIL_CODE = "CQ00QK5R";
-const ATTENTION_CHECK_FAIL_CODE = "C1M4X6HB";
+const SUCCESS_CODE = "C9D9VDNV";
+const FAIL_CODE = "CGWR0XAE";
+const ATTENTION_CHECK_FAIL_CODE = "CZSQCEYT";
 
 const ATTENTION_CHECKS = [
   {
